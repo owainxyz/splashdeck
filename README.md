@@ -6,8 +6,6 @@ The official fifine Control Deck software is Windows-only and does not run under
 
 > **The UI was made with AI assistance.**
 
-![splashdeck](screenshot.png)
-
 ## Features
 
 **Splash screen**
